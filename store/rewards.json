@@ -24,15 +24,33 @@
     "thumbnail": "images/happyHour24hr.png",
     "description": "Time & event pixel rewards are doubled for the rest of stream",
     "tags": ["Event", "Bonuses"],
+    "featured": false
+  },
+  {
+    "name": "Payday Game Night",
+    "cost": 15000,
+    "command": "!buy payday",
+    "thumbnail": "images/payday aces high key art.jpg",
+    "description": "Sponsor a night of Payday: Aces High with the community",
+    "tags": ["Game", "Stream", "Event"],
     "featured": true
   },
   {
-    "name": "Paper Beast",
-    "cost": 35000,
-    "command": "!buy paperbeast",
-    "thumbnail": "images/paperBeast.png",
-    "description": "Time & event pixel rewards are doubled for the rest of stream",
-    "tags": ["Game", "Stream", "Playthrough"],
+    "name": "FlatOut 4 Race Night",
+    "cost": 15000,
+    "command": "!buy flatout",
+    "thumbnail": "images/flatout 4 vr key art.jpg",
+    "description": "Sponsor a night of FlatOut 4: Total Insanity VR with the community",
+    "tags": ["Game", "Stream", "Event"],
+    "featured": false
+  },
+  {
+    "name": "Dungeons of Eternity Night",
+    "cost": 15000,
+    "command": "!buy dungeons",
+    "thumbnail": "images/dungeons of eternity.jpg",
+    "description": "Sponsor a night of Dungeons of Eternity with the community",
+    "tags": ["Game", "Stream", "Event"],
     "featured": false
   },
   {
@@ -42,15 +60,6 @@
     "thumbnail": "images/potatoV2.png",
     "description": "Streamer does a full stream in a potato costume",
     "tags": ["Event", "Stream"],
-    "featured": false
-  },
-  {
-    "name": "Retropolis 2",
-    "cost": 35000,
-    "command": "!buy retro2",
-    "thumbnail": "images/retropolis2.png",
-    "description": "A full playthrough of Retropolis 2: Never Say Goodbye",
-    "tags": ["Game", "Stream", "Playthrough"],
     "featured": false
   },
   {
