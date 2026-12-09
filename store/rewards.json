@@ -39,7 +39,7 @@
     "name": "FlatOut 4 Race Night",
     "cost": 15000,
     "command": "!buy flatout",
-    "thumbnail": "images/flatout 4 vr key art.jpg",
+    "thumbnail": "images/flatout 4 vr key art.png",
     "description": "Sponsor a night of FlatOut 4: Total Insanity VR with the community",
     "tags": ["Game", "Stream", "Event"],
     "featured": false
@@ -48,7 +48,7 @@
     "name": "Dungeons of Eternity Night",
     "cost": 15000,
     "command": "!buy dungeons",
-    "thumbnail": "images/dungeons of eternity.jpg",
+    "thumbnail": "images/dungeons of eternity.png",
     "description": "Sponsor a night of Dungeons of Eternity with the community",
     "tags": ["Game", "Stream", "Event"],
     "featured": false
