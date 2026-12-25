@@ -181,3 +181,18 @@ th:last-child,td:last-child { text-align: right; }
 
 /* v1.1.1: visually distinguish purchased crew discoveries from personal catches. */
 .crew-discovery-note {display:inline-block; margin:.15rem 0 .5rem; padding:.2rem .55rem; border:1px solid rgba(238,170,91,.38); border-radius:999px; color:#f6c889; background:rgba(200,133,65,.10); font-size:.76rem; font-weight:700;}
+
+/* v1.1.2: Compact, six-tier discovery tally under the Collection heading. */
+.rarity-summary { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 0 0 18px; }
+.rarity-summary-item { --tier: #9098ac; background: var(--paper); border: 1px solid var(--border); border-top: 3px solid var(--tier); border-radius: 11px; padding: 11px 12px 10px; min-width: 0; }
+.rarity-summary-item.rarity-junk { --tier: #a9a8ab; }
+.rarity-summary-item.rarity-common { --tier: #7cdaab; }
+.rarity-summary-item.rarity-uncommon { --tier: #6bd9e4; }
+.rarity-summary-item.rarity-rare { --tier: #78aafa; }
+.rarity-summary-item.rarity-epic { --tier: #c78afc; }
+.rarity-summary-item.rarity-legendary { --tier: #ffd27c; }
+.rarity-summary-label { display: block; font-size: 12px; font-weight: 750; color: var(--tier); }
+.rarity-summary-item strong { display: block; font-size: clamp(22px, 2.5vw, 28px); line-height: 1.2; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.rarity-summary-item strong span { color: var(--muted); font-size: .63em; font-weight: 600; }
+@media (max-width: 840px) { .rarity-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .rarity-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } }
