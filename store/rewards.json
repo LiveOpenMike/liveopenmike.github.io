@@ -27,6 +27,33 @@
     "featured": false
   },
   {
+    "name": "Fishing Rod Upgrade",
+    "cost": 500,
+    "command": "!buy fishrod",
+    "thumbnail": "images/fishrod.png",
+    "description": "Improves rarity changes during chat fishing. Expires at end of stream. Can be combined with fishing boat.",
+    "tags": ["Stream"],
+    "featured": false
+  },
+  {
+    "name": "Rent Fishing Boat",
+    "cost": 1000,
+    "command": "!buy fishboat",
+    "thumbnail": "images/fishboat.png",
+    "description": "Improves rarity changes during chat fishing. Expires at end of stream. Can be combined with fishing rod.",
+    "tags": ["Stream"],
+    "featured": false
+  },
+  {
+    "name": "Charter A Fishing Crew",
+    "cost": 5000,
+    "command": "!buy fishcrew",
+    "thumbnail": "images/charter.png",
+    "description": "Guarantees catch of a missing item from your fishing rolodex. One time per stream.",
+    "tags": ["Stream"],
+    "featured": false
+  },
+  {
     "name": "Payday Game Night",
     "cost": 15000,
     "command": "!buy payday",
