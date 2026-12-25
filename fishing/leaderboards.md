@@ -7,7 +7,7 @@ title: "Fishing Leaderboards"
 
 Lake Spud-perior · January 2027  
 
-Data through: December 24, 2026 at 10:04 PM ET  
+Data through: December 25, 2026 at 03:24 AM ET  
 
 Both rankings exclude junk.
 
@@ -15,25 +15,25 @@ Both rankings exclude junk.
 
 | Rank | Angler | Total |
 |---|---|---|
-| 1 | [liveopenbot](anglers/725455316.html) | 3 |
+| 1 | [liveopenbot](anglers/725455316.html) | 5 |
 
 
 ## Monthly total weight
 
 | Rank | Angler | Total |
 |---|---|---|
-| 1 | [liveopenbot](anglers/725455316.html) | 11.79 lb |
+| 1 | [liveopenbot](anglers/725455316.html) | 31.14 lb |
 
 
 ## All-time catches
 
 | Rank | Angler | Total |
 |---|---|---|
-| 1 | [liveopenbot](anglers/725455316.html) | 3 |
+| 1 | [liveopenbot](anglers/725455316.html) | 5 |
 
 
 ## All-time total weight
 
 | Rank | Angler | Total |
 |---|---|---|
-| 1 | [liveopenbot](anglers/725455316.html) | 11.79 lb |
+| 1 | [liveopenbot](anglers/725455316.html) | 31.14 lb |
