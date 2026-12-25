@@ -3,7 +3,7 @@ layout: null
 title: "Fishing Leaderboards"
 ---
 
-# 🎣 Fishing Leaderboards — In progress
+# 🎣 Fishing Leaderboards — Upcoming
 
 Lake Spud-perior · January 2027  
 

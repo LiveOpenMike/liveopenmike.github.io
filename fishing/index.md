@@ -7,7 +7,7 @@ title: "Fishing Home"
 
 **Lake Spud-perior — January 5–31, 2027**
 
-League status: **In progress**  
+League status: **Upcoming**  
 
 Data through: December 24, 2026 at 10:04 PM ET
 
