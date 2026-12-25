@@ -1,4 +1,4 @@
-/* Live Open Mike Fishing / v1.0.8 — lightweight public-site styling.
+/* Live Open Mike Fishing / v1.0.9 — lightweight public-site styling.
    No images, JavaScript, external fonts, or tracking requests. */
 :root {
   color-scheme: dark;
@@ -148,3 +148,33 @@ th:last-child,td:last-child { text-align: right; }
   .directory-page table { display: block; overflow-x: auto; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* v1.0.9: Highlight the waterway on every fishing page. */
+.location-block { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; margin: 18px 0 14px; }
+.location-kicker { text-transform: uppercase; font-size: 11px; font-weight: 800; letter-spacing: .14em; color: #d9c1ff; }
+.location-name { display: block; font-size: clamp(25px, 4vw, 38px); line-height: 1.2; letter-spacing: -.025em; color: #ffc68a; font-weight: 900; text-shadow: 0 0 24px rgba(245, 160, 100, .18); }
+.profile-hero .location-block { margin: 15px 0 24px; }
+.profile-hero .location-name { font-size: clamp(26px, 4.1vw, 40px); }
+/* Leaderboards stay fully readable even with JavaScript disabled. */
+.leaderboard-controls { display: none; }
+.leaderboards-enhanced .leaderboard-controls { display: block; margin-top: 26px; padding: 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--paper); }
+.leaderboard-tabs { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; margin-bottom: 18px; }
+.leaderboard-tabs button, .leaderboard-pagination button { background: var(--raised); color: var(--ink); border: 1px solid var(--border); border-radius: 9px; font: inherit; font-size: 13px; padding: 10px 8px; font-weight: 700; cursor: pointer; }
+.leaderboard-tabs button[aria-pressed="true"] { background: #65459b; border-color: #b992fa; color: #fff; }
+.leaderboard-tabs button:hover, .leaderboard-pagination button:hover:not(:disabled) { border-color: var(--accent); }
+.leaderboard-tabs button:focus-visible, .leaderboard-pagination button:focus-visible, #angler-search:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.search-label { display: block; margin-bottom: 6px; font-weight: 750; font-size: 13px; }
+#angler-search { width: 100%; max-width: 520px; padding: 12px 14px; border: 1px solid #69608c; border-radius: 9px; background: #101428; color: var(--ink); font: inherit; font-size: 16px; }
+#angler-search::placeholder { color: #a9acc7; }
+.search-note { margin: 8px 0 0; color: var(--muted); font-size: 12px; }
+.leaderboard-panel[hidden], .leaderboard-panel tr[hidden], .leaderboard-no-matches[hidden] { display: none !important; }
+.leaderboard-no-matches { padding: 18px; border: 1px dashed var(--border); border-radius: 10px; color: var(--muted); }
+.leaderboard-pagination { display: none; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: -14px 0 24px; }
+.leaderboards-enhanced .leaderboard-pagination { display: flex; }
+.leaderboard-pagination .page-summary { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.leaderboard-pagination button:disabled { cursor: default; opacity: .4; }
+@media (max-width: 720px) {
+  .leaderboard-tabs { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .leaderboards-enhanced .leaderboard-controls { padding: 14px; }
+  .location-name { font-size: clamp(24px, 6vw, 32px); }
+}
