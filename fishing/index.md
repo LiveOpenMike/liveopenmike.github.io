@@ -9,7 +9,7 @@ title: "Fishing Home"
 
 League status: **In progress**  
 
-Data through: December 24, 2026 at 09:23 PM ET
+Data through: December 24, 2026 at 10:04 PM ET
 
 [View all four leaderboards](leaderboards.html)
 
