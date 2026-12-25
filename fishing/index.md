@@ -9,10 +9,12 @@ title: "Fishing Home"
 
 League status: **In progress**  
 
-Data through: No catches recorded yet
+Data through: December 24, 2026 at 09:23 PM ET
 
 [View all four leaderboards](leaderboards.html)
 
 
 
 ## Anglers
+
+- [liveopenbot](anglers/725455316.html)
