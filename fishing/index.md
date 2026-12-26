@@ -3,15 +3,15 @@ layout: null
 title: "Fishing Home"
 ---
 
-# 🎣 Live Open Mike Fishing
+# Live Open Mike Fishing
 
 **Lake Spud-perior — January 5–31, 2027**
 
-League status: **Upcoming**  
+Season status: **Upcoming**  
 
 Data through: December 25, 2026 at 03:45 AM ET
 
-## 🎣 Welcome to Live Open Mike Fishing!
+## Welcome to Live Open Mike Fishing!
 
 **Cast a line, collect strange fish, earn Pixels, and become a legendary angler!**
 
@@ -19,7 +19,7 @@ Live Open Mike Fishing is a free, chat-powered fishing game played during Live O
 
 Each month brings a new fishing season, fresh challenges, and a chance to climb the leaderboards.
 
-### 💬 Twitch Chat Commands
+### Twitch Chat Commands
 
 | Command | What it does |
 |---|---|
@@ -27,7 +27,7 @@ Each month brings a new fishing season, fresh challenges, and a chance to climb 
 | `!dex` | Get a link to your personal Angler's Rolodex. |
 | `!fishing` | Get a link to this website to explore leaderboards, challenges, and collections. |
 
-### 🐟 Build Your Rolodex
+### Build Your Rolodex
 
 Every unique fish or piece of junk you discover is added to your personal **Angler's Rolodex**. Track your discoveries, catch counts, personal best weights, and progress toward completing each fishing location.
 
@@ -35,7 +35,7 @@ New discoveries are marked with **⭐ NEW!** in Twitch chat, so you'll always kn
 
 Along the way, earn permanent **Bronze, Silver, and Gold Medals** for accomplishments like catching rare fish, reaching catch milestones, and completing collections.
 
-### 🏆 Climb the Leaderboards
+### Climb the Leaderboards
 
 Compete with other anglers across four leaderboards:
 
@@ -48,7 +48,7 @@ Monthly standings start fresh with each new season, while your all-time records,
 
 **Junk still earns Pixels and fills your collection, but doesn't count toward catch or weight leaderboards.**
 
-### 🛒 Upgrade Your Fishing Experience
+### Upgrade Your Fishing Experience
 
 Want to improve your odds? Spend your stream Pixels on optional fishing upgrades!
 
@@ -68,19 +68,19 @@ Want to improve your odds? Spend your stream Pixels on optional fishing upgrades
 
 All three upgrades are completely optional. You can fish, fill your Rolodex, and participate in challenges without spending a single Pixel.
 
-### 🎯 Take On Monthly Fishing Challenges
+### Take On Monthly Fishing Challenges
 
 Each month features **three special challenges** with opportunities to earn bonus Pixels.
 
-**🎣 Participation Challenge**
+**Participation Challenge**
 
 An accessible personal goal designed to reward anglers simply for getting out there and fishing regularly.
 
-**🧭 Specialty Challenge**
+**Specialty Challenge**
 
 A more focused personal objective that might involve catching different species, reaching a weight milestone, or accomplishing something specific to the month's fishing location.
 
-**🌊 Community Challenge**
+**Community Challenge**
 
 Everyone works together toward a shared goal! Every qualifying catch contributes to the community's progress. When the community succeeds, eligible participating anglers earn a bonus Pixel reward at the end of the month.
 
